@@ -47,7 +47,7 @@ Traditional MVC pattern
 1. Clone Repository
 
 ```bash
-git@github.com:arwegasira/Lick-Observatory-Node-Server.git
+git clone git@github.com:arwegasira/Kiza_CustomerPortal_Server.git
 ```
 
 2. Install Dependencies
